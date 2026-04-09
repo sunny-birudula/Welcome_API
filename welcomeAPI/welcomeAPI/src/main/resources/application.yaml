@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: welcomeAPI
+
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'
